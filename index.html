@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de proyectos web de Karla">
+  <title>Karla | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="Style/style.css">
+  <noscript><style>[data-aos]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#proyectos">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <a class="nav__brand" href="#inicio">Karla</a>
+      <ul class="nav__links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero__content" data-aos="fade-up">
+        <p class="hero__eyebrow">Hola, soy</p>
+        <h1>karla</h1>
+        <p class="hero__role">Estudiante · Desarrollo web</p>
+        <p class="hero__text">Construyo páginas y aplicaciones web con HTML, CSS y JavaScript.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <h2 class="section__title" data-aos="fade-up">Sobre mí</h2>
+      <div class="about" data-aos="fade-up">
+        <p>Mi nombre es Karla Flores, curso el 5to semestre en Ingeniería en Software, lo que mas disfruto de la materia es el Css</p>
+        <ul class="chips" aria-label="Tecnologías que uso">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <h2 class="section__title" data-aos="fade-up">Proyectos</h2>
+      <p id="status" class="status" role="status">Cargando proyectos...</p>
+      <div id="projects" class="projects"></div>
+    </section>
+
+    <section id="contacto" class="section section--center">
+      <h2 class="section__title" data-aos="fade-up">Contacto</h2>
+      <p data-aos="fade-up">¿Quieres trabajar conmigo o tienes una duda? Escríbeme.</p>
+      <div class="hero__actions" data-aos="fade-up">
+        <a class="btn" href="karla.flores267460@potros.itson.edu.mx">Enviar correo</a>
+        <a class="btn btn--ghost" href="https://github.com/Kaaarlt" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Karla</p>
+  </footer>
+
+  <template id="project-template">
+    <article class="card" data-aos="fade-up">
+      <div class="card__media"><img class="card__image" alt="" loading="lazy"></div>
+      <div class="card__body">
+        <h3 class="card__title"></h3>
+        <p class="card__description"></p>
+        <ul class="chips"></ul>
+        <a class="card__link" target="_blank" rel="noopener noreferrer">Ver repositorio</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+  <script src="Scripts/main.js" defer></script>
+</body>
+</html>
