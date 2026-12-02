@@ -13,11 +13,13 @@
   <noscript><style>[data-aos]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+  <div id="particles" aria-hidden="true"></div>
   <a class="skip-link" href="#proyectos">Saltar al contenido</a>
 
   <header class="site-header">
     <nav class="nav" aria-label="Principal">
-      <a class="nav__brand" href="#inicio">Karla</a>
+      <a class="nav__brand" href="#inicio">
+      <img class="nav__avatar" src="Images/foto.jpeg" alt="" width="52" height="52"> Karla</a>
       <ul class="nav__links">
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
@@ -30,7 +32,7 @@
     <section id="inicio" class="hero">
       <div class="hero__content" data-aos="fade-up">
         <p class="hero__eyebrow">Hola, soy</p>
-        <h1>karla</h1>
+        <h1>Karla</h1>
         <p class="hero__role">Estudiante · Desarrollo web</p>
         <p class="hero__text">Construyo páginas y aplicaciones web con HTML, CSS y JavaScript.</p>
         <div class="hero__actions">
@@ -41,33 +43,44 @@
     </section>
 
     <section id="sobre-mi" class="section">
-      <h2 class="section__title" data-aos="fade-up">Sobre mí</h2>
-      <div class="about" data-aos="fade-up">
-        <p>Mi nombre es Karla Flores, curso el 5to semestre en Ingeniería en Software, lo que mas disfruto de la materia es el Css</p>
-        <ul class="chips" aria-label="Tecnologías que uso">
-          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
-        </ul>
+      <h2 class="section__title" data-aos="fade-up">Sobre mí ౨ৎ</h2>
+      <div class="about">
+        <div class="about__text" data-aos="fade-up">
+          <p>Mi nombre es Karla Flores, curso el 5.º semestre de Ingeniería en Software y lo que más disfruto de la carrera es la libertad de diseño.</p>
+          <p>Elegí esta carrera porque en la preparatoria cursé la especialidad de programación, donde aprendí un poco de Java, también llevé algo de Aplicaciones web y Base de datos</p>
+          <p>Desde entonces he seguido practicando con HTML, CSS y JavaScript en páginas web, y con Java en aplicaciones de escritorio, en red y web. Me gusta que lo que construyo se vea bien y funcione.</p>
+          <ul class="chips" aria-label="Tecnologías que uso">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Java</li><li>Git</li>
+          </ul>
+        </div>
+        <dl class="facts" data-aos="fade-up" data-aos-delay="150">
+          <div class="facts__item"><dt>Carrera</dt><dd>Ingeniería en Software</dd></div>
+          <div class="facts__item"><dt>Semestre</dt><dd>5.º</dd></div>
+          <div class="facts__item"><dt>Lo que más disfruto</dt><dd>CSS</dd></div>
+          <div class="facts__item"><dt>Proyectos</dt><dd id="stat-projects">–</dd></div>
+          <div class="facts__item"><dt>Tecnologías usadas</dt><dd id="stat-tech">–</dd></div>
+        </dl>
       </div>
     </section>
 
     <section id="proyectos" class="section">
-      <h2 class="section__title" data-aos="fade-up">Proyectos</h2>
+      <h2 class="section__title" data-aos="fade-up">Proyectos ౨ৎ</h2>
       <p id="status" class="status" role="status">Cargando proyectos...</p>
       <div id="projects" class="projects"></div>
     </section>
 
     <section id="contacto" class="section section--center">
-      <h2 class="section__title" data-aos="fade-up">Contacto</h2>
+      <h2 class="section__title" data-aos="fade-up">Contacto ౨ৎ</h2>
       <p data-aos="fade-up">¿Quieres trabajar conmigo o tienes una duda? Escríbeme.</p>
       <div class="hero__actions" data-aos="fade-up">
-        <a class="btn" href="karla.flores267460@potros.itson.edu.mx">Enviar correo</a>
-        <a class="btn btn--ghost" href="https://github.com/Kaaarlt" target="_blank" rel="noopener noreferrer">GitHub</a>
+       <a class="btn" href="mailto:karla.flores267460@potros.itson.edu.mx">Enviar correo</a>
+       <a class="btn btn--ghost" href="https://github.com/Kaaarlt" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Karla</p>
+    <p>Karla Paola Flores López © <span id="year"></span></p>
   </footer>
 
   <template id="project-template">
@@ -83,6 +96,7 @@
   </template>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js" defer></script>
   <script src="Scripts/main.js" defer></script>
 </body>
 </html>

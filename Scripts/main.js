@@ -1,5 +1,5 @@
 const API_BASE = "https://portfolio-api-three-black.vercel.app/api/v1";
-const ITSON_ID = "267460";
+const ITSON_ID = "260406";
 
 const grid = document.getElementById("projects");
 const status = document.getElementById("status");
@@ -75,12 +75,36 @@ function createCard(project) {
   return card;
 }
 
+function countUp(element, target) {
+  if (target === 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    element.textContent = target;
+    return;
+  }
+  const duration = 1000;
+  const start = performance.now();
+  const tick = (now) => {
+    const progress = Math.min((now - start) / duration, 1);
+    element.textContent = Math.round(progress * target);
+    if (progress < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+function showStats(projects) {
+  const technologies = new Set(
+    projects.flatMap((project) => project.technologies ?? []).map((item) => item.trim().toLowerCase())
+  );
+  countUp(document.getElementById("stat-projects"), projects.length);
+  countUp(document.getElementById("stat-tech"), technologies.size);
+}
+
 async function init() {
   document.getElementById("year").textContent = new Date().getFullYear();
   initParticles();
 
   try {
     const projects = await getPublicProjects(ITSON_ID);
+    showStats(projects);
     if (projects.length) {
       projects.forEach((project) => grid.append(createCard(project)));
       status.hidden = true;
